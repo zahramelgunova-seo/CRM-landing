@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CRM-интегратор в Казани: внедрение и настройка Битрикс24, интеграция и обучение команды.">
+  <meta name="theme-color" content="#101a2d">
+  <title>Внедрение Битрикс24 в Казани</title>
+  <style>
+    :root{--ink:#17243a;--muted:#667085;--navy:#101a2d;--blue:#4169e1;--cyan:#b8f1e4;--paper:#f5f7fb;--white:#fff;--line:#e6eaf1;--radius:22px;--shadow:0 18px 50px rgba(21,35,60,.09)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit}.demo-banner{padding:9px 18px;text-align:center;background:#fff1cc;color:#684d0b;font-size:13px;font-weight:650}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.header{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:750}.brand-icon{width:38px;height:38px;border-radius:12px;background:var(--blue);color:white;display:grid;place-items:center;font-weight:800}.header-right{display:flex;align-items:center;gap:22px}.phone{font-weight:700;text-decoration:none}.phone small{display:block;color:var(--muted);font-weight:450;font-size:11px;text-align:right}.button{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border-radius:12px;background:var(--blue);color:white;text-decoration:none;font-weight:700;border:0;transition:.18s ease}.button:hover{background:#3155c5;transform:translateY(-1px)}.button:focus-visible,a:focus-visible{outline:3px solid #ffbd4a;outline-offset:3px}.button-light{background:white;color:var(--navy)}.button-light:hover{background:#eaf0ff;color:var(--navy)}.hero{background:var(--navy);color:white;border-radius:28px;overflow:hidden;position:relative;padding:clamp(34px,7vw,82px);display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center}.hero:after{content:"";position:absolute;width:420px;height:420px;border-radius:50%;right:-110px;top:-150px;background:radial-gradient(circle,#415fa8 0,rgba(65,95,168,.14) 60%,transparent 70%)}.hero-copy,.hero-art{position:relative;z-index:1}.eyebrow{margin:0 0 16px;color:var(--cyan);font-size:13px;letter-spacing:.13em;text-transform:uppercase;font-weight:750}.hero h1{max-width:720px;margin:0;font-size:clamp(38px,5.3vw,64px);line-height:1.04;letter-spacing:-.045em}.hero p.lead{max-width:590px;margin:22px 0 28px;color:#d5dced;font-size:18px}.hero-note{margin:12px 0 0;color:#aab8d2;font-size:12px}.hero-art{min-height:280px;display:grid;place-items:center}.dashboard{width:min(100%,340px);padding:22px;border:1px solid rgba(255,255,255,.17);border-radius:20px;background:rgba(255,255,255,.08);backdrop-filter:blur(8px);box-shadow:0 28px 60px rgba(0,0,0,.2);transform:rotate(2deg)}.dash-top{display:flex;align-items:center;justify-content:space-between;color:#d5dced;font-size:12px}.dots{display:flex;gap:5px}.dots i{width:7px;height:7px;border-radius:50%;background:#a5b4ce}.dash-title{margin:24px 0 16px;font-weight:700}.pipeline{display:grid;gap:9px}.pipe-row{display:flex;justify-content:space-between;gap:10px;padding:11px 12px;border-radius:10px;background:rgba(255,255,255,.1);font-size:12px}.pipe-row b{color:var(--cyan);font-weight:650}.section{padding:76px 0}.section-head{max-width:660px;margin-bottom:30px}.kicker{color:var(--blue);font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:750}.section h2{margin:8px 0 10px;font-size:clamp(28px,4vw,42px);line-height:1.12;letter-spacing:-.03em}.section-head p{margin:0;color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{padding:25px;border:1px solid var(--line);border-radius:var(--radius);background:var(--white);box-shadow:0 8px 28px rgba(21,35,60,.035)}.card-icon{width:42px;height:42px;border-radius:13px;background:#edf1ff;color:var(--blue);display:grid;place-items:center;font-weight:800}.card h3{margin:18px 0 8px;font-size:19px}.card p{margin:0;color:var(--muted);font-size:14px}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;counter-reset:step}.step{padding:22px;border-top:2px solid #cad4ed;background:var(--white);border-radius:0 0 16px 16px}.step:before{counter-increment:step;content:"0" counter(step);display:block;margin-bottom:20px;color:var(--blue);font-weight:800;font-size:13px}.step h3{margin:0 0 7px;font-size:16px}.step p{margin:0;color:var(--muted);font-size:13px}.faq{display:grid;gap:12px;max-width:850px}.faq details{background:white;border:1px solid var(--line);border-radius:14px;padding:18px 20px}.faq summary{font-weight:700;cursor:pointer}.faq details p{margin:12px 0 0;color:var(--muted)}.contact{padding:38px;background:#e9efff;border-radius:24px;display:flex;justify-content:space-between;gap:25px;align-items:center}.contact h2{margin:0 0 8px;font-size:clamp(25px,3vw,34px)}.contact p{margin:0;color:#52617c}.contact-actions{display:flex;gap:12px;flex-wrap:wrap}.footer{padding:28px 0 44px;color:var(--muted);font-size:13px}.footer-inner{display:flex;justify-content:space-between;gap:20px;border-top:1px solid var(--line);padding-top:20px}.muted-link{color:var(--muted)}
+    @media(max-width:850px){.hero{grid-template-columns:1fr}.hero-art{min-height:220px}.cards{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:560px){.wrap{width:min(100% - 28px,1120px)}.header{height:auto;min-height:70px}.header-right{gap:10px}.header .button{display:none}.phone{font-size:14px}.phone small{display:none}.hero{padding:30px 22px;border-radius:20px}.hero h1{font-size:39px}.hero p.lead{font-size:16px}.dashboard{transform:none}.section{padding:54px 0}.steps{grid-template-columns:1fr}.contact{padding:25px;align-items:flex-start;flex-direction:column}.footer-inner{flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Сколько времени занимает внедрение CRM?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Срок зависит от задач, числа пользователей, интеграций и готовности процессов. После первичной встречи мы дадим вам подробный документ с описанием задач, сроками и стоимостью." 
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Сколько стоит внедрение Битрикс24?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Стоимость зависит от объёма настройки, числа пользователей и необходимых интеграций" 
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "С чего начинается работа над CRM?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Работа начинается с обсуждения процесса продаж, текущих инструментов и задач команды. После этого определяют объём работ, этапы и критерии приёмки." 
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="demo-banner">Кейс для портфолио · БАННЕР 1</div>
+  <header class="wrap header">
+    <a class="brand" href="#top" aria-label="CRM-интегратор — главная">
+      <span class="brand-icon" aria-hidden="true">CRM</span>
+      <span>CRM-интегратор</span>
+    </a>
+    <div class="header-right">
+      <a class="phone" href="#contact"><small>Связаться с нами</small>Запросить консультацию</a>
+      <a class="button" href="#contact">Обсудить задачу</a>
+    </div>
+  </header>
+
+  <main id="top" class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Внедрение Битрикс24 · Казань</p>
+        <h1 id="hero-title">CRM, настроенная под ваш процесс продаж</h1>
+        <p class="lead">Помогаем описать этапы работы с клиентами, настроить Битрикс24, подключить нужные интеграции и обучить команду.</p>
+        <a class="button button-light" href="#contact">Обсудить задачу</a>
+        <p class="hero-note">Учебная страница: услуги, сроки и результаты в этом примере не являются предложением реальной компании.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="dashboard">
+          <div class="dash-top"><span>Воронка продаж</span><span class="dots"><i></i><i></i><i></i></span></div>
+          <div class="dash-title">Работа с заявками</div>
+          <div class="pipeline">
+            <div class="pipe-row"><span>Новая заявка</span><b>01</b></div>
+            <div class="pipe-row"><span>Связались</span><b>02</b></div>
+            <div class="pipe-row"><span>Подготовили предложение</span><b>03</b></div>
+            <div class="pipe-row"><span>Сделка закрыта</span><b>04</b></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="services-title">
+      <div class="section-head">
+        <span class="kicker">Услуги</span>
+        <h2 id="services-title">Настраиваем CRM вокруг реальных задач команды</h2>
+        <p>Состав работ определяется после знакомства с текущими процессами. Ниже — направления услуг в учебном примере.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="card-icon" aria-hidden="true">01</span>
+          <h3>Внедрение CRM</h3>
+          <p>Настройка воронки, полей, задач и автоматизаций под согласованный процесс продаж.</p>
+        </article>
+        <article class="card">
+          <span class="card-icon" aria-hidden="true">02</span>
+          <h3>Интеграции</h3>
+          <p>Проработка передачи заявок с сайта и других каналов в CRM. Состав интеграций уточняется отдельно.</p>
+        </article>
+        <article class="card">
+          <span class="card-icon" aria-hidden="true">03</span>
+          <h3>Обучение команды</h3>
+          <p>Разбор рабочих сценариев и обучение сотрудников использованию согласованных функций системы.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="process-title">
+      <div class="section-head">
+        <span class="kicker">Как строится проект</span>
+        <h2 id="process-title">Понятные этапы до запуска</h2>
+        <p>Последовательность помогает согласовать ожидания и проверить результат каждого этапа.</p>
+      </div>
+      <div class="steps">
+        <article class="step"><h3>Знакомство</h3><p>Обсуждаем задачи, продажи и текущие инструменты.</p></article>
+        <article class="step"><h3>Планирование</h3><p>Фиксируем объём работ, приоритеты и критерии приёмки.</p></article>
+        <article class="step"><h3>Настройка</h3><p>Выполняем согласованные настройки и проверяем сценарии.</p></article>
+        <article class="step"><h3>Передача</h3><p>Показываем команде работу системы и передаём материалы.</p></article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="faq-title">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">Частые вопросы</h2>
+        <p>ПОМЕТКА</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Сколько времени занимает внедрение CRM?</summary>
+          <p>Срок зависит от задач, числа пользователей, интеграций и готовности процессов. После первичного обсуждения можно составить план и оценить сроки проекта.</p>
+        </details>
+        <details>
+          <summary>Сколько стоит внедрение Битрикс24?</summary>
+          <p>Стоимость зависит от объёма настройки, числа пользователей и необходимых интеграций. Для расчёта сначала уточняют задачи и состав работ.</p>
+        </details>
+        <details>
+          <summary>С чего начинается работа над CRM?</summary>
+          <p>С обсуждения процесса продаж, текущих инструментов и задач команды. После этого определяют объём работ, этапы и критерии приёмки.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <div>
+        <h2 id="contact-title">Обсудим задачу вашей команды</h2>
+        <p>В учебной версии форма не подключена. Здесь нужно разместить реальный контакт только после согласования владельца проекта.</p>
+      </div>
+      <div class="contact-actions">
+        <a class="button" href="mailto:example@example.com?subject=Демо%3A%20обсуждение%20CRM">Демонстрационная ссылка</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <div class="footer-inner">
+      <span>CRM-интегратор · учебный проект</span>
+      <span>Казань · Демонстрационные сведения, не коммерческое предложение</span>
+    </div>
+  </footer>
+</body>
+</html>
